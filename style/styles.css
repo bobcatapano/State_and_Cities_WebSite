@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #5a8fdc;
+    padding: 20px;
+    color: white;
+}
+
+.logo img {
+    width: 80px;
+    display: block;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: red; /* Change the text color to red on hover */
+    text-decoration: underline; /* Add an underline on hover */
+}
+
+.state-intro {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 30px;
+    background-color: #7fb0f5;
+    gap: 30px;
+    align-items: stretch; /* make children fill the tallest item */
+}
+
+.map {
+    flex: 1 1 250px;   /* allow width to grow, min 250px */
+    min-width: 250px;
+    display: flex;     /* allows image to stretch */
+}
+
+.map img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* ensures full image fits inside the container */
+    display: block;
+}
+
+.intro-content {
+    flex: 1 1 300px;
+}
+
+.state-aside {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #9dc2f7;
+}
+
+.cities {
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    padding: 40px;
+    background-color: #5a8fdc;
+}
+
+.city-card {
+    width: 300px;
+    text-align: center;
+    background-color: #9dc2f7;
+    padding: 20px;
+}
+
+.city-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    border-radius: 6px;
+}
+
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 300px;      /* keep same height */
+    overflow: hidden;   /* hide anything outside */
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* fits image inside container without cropping */
+    display: block;
+    background-color: #7fb0f5; /* optional: fill empty space */
+}
+
+.slide.active {
+    display: block;
+}
+
+.footer {
+    background-color: #3b6bb3;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.footer a {
+    color: white;
+    text-decoration: none;
+}
+
+#message {
+    border: 2px solid #5a8fdc;
+    background-color: #f0f6ff;
+}
+
+#map-float {
+    float: left;
+    width: 300px;
+    margin-right: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block; /* ensures label is on its own line */
+    margin-bottom: 5px;
+}
+
+textarea {
+    width: 100%; /* make it full width */
+    box-sizing: border-box;
+}
+
+.form-row {
+    margin-bottom: 10px;
+}
+
+label {
+    display: inline-block;
+    width: 120px; /* fixed width for alignment */
+    text-align: right;
+    margin-right: 10px;
+}
+
+input, textarea {
+    width: 300px;
+    box-sizing: border-box;
+}
+
+

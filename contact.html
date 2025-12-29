@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>State of Wisconsin Contact Page</title>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="style/styles.css" />
+    <style>
+        body {
+            margin: 0; /* Remove default body margin */
+        }
+
+        main {
+            width: 80%; /* Define a width so margins have space to work */
+            margin-left: auto; /* Auto margin on the left */
+            margin-right: auto; /* Auto margin on the right */
+
+            /* Optional: Add styles to visualize */
+            padding: 20px;
+            border: 2px solid black;
+            text-align: center; /* Centers text inside the main element */
+        }
+    </style>
+    <style>
+        table, th, td {
+            border: 1px solid black;
+            border-collapse: collapse;
+            padding: 10px;
+            text-align: center;
+            margin-left: auto; /* Auto margin on the left */
+            margin-right: auto; /* Auto margin on the right */
+
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+
+</head>
+<body>
+<script>
+    function checkEmails(event) {
+        const emailInput = document.getElementById('email').value;
+        const emailInputRE = document.getElementById('email_confirm').value;
+
+        if (emailInput !== emailInputRE) {
+            event.preventDefault();
+            alert("Error: The email addresses do not match!");
+            return false;
+        }
+        return true;
+    }
+</script>
+<header class="header">
+    <div class="logo">
+        <a href="index.html"> <img src="images/images_stateflag.png" alt="State Flag"></a>
+    </div>
+    <nav class="nav">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="racine.html">Racine</a></li>
+            <li><a href="madison.html">Madison</a></li>
+            <li><a href="milwaukee.html">Milwaukee</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <h2>Create a message, and we will try to get back to you during business hours.</h2>
+    <form action="" onsubmit="return checkEmails(event)" method="POST">
+        <div class="form-row">
+            <label for="first">First Name:</label>
+            <input type="text" name="first" id="first">
+        </div>
+
+        <div class="form-row">
+            <label for="last">Last Name:</label>
+            <input type="text" name="last" id="last">
+        </div>
+
+        <div class="form-row">
+            <label for="email">Email:</label>
+            <input type="text" name="Email" id="email">
+        </div>
+
+        <div class="form-row">
+            <label for="email_confirm">Re-Email:</label>
+            <input type="text" name="EmailConfirm" id="email_confirm">
+        </div>
+
+        <div class="form-row">
+            <label for="message">Message:</label><br>
+            <textarea name="Message" id="message" cols="50" rows="10"></textarea>
+        </div>
+
+        <div class="form-row">
+            <input type="submit" value="Submit">
+        </div>
+    </form>
+    <h2>Business Hours (excluding holidays)</h2>
+    <table>
+        <thead>
+        <tr>
+            <th>Day</th>
+            <th>Morning</th>
+            <th>Afternoon</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>Monday</td>
+            <td><time datetime="09:00">9:00 AM</time> - <time datetime="12:00">12:00 PM</time></td>
+            <td><time datetime="13:00">1:00 PM</time> - <time datetime="16:00">4:00 PM</time></td>
+        </tr>
+        <tr>
+            <td>Tuesday</td>
+            <td><time datetime="09:00">9:00 AM</time> - <time datetime="12:00">12:00 PM</time></td>
+            <td><time datetime="13:00">1:00 PM</time> - <time datetime="16:00">4:00 PM</time></td>
+        </tr>
+        <tr>
+            <td>Wednesday</td>
+            <td colspan="2">Not Available</td>
+        </tr>
+        <tr>
+            <td>Thursday</td>
+            <td><time datetime="09:00">9:00 AM</time> - <time datetime="12:00">12:00 PM</time></td>
+            <td><time datetime="13:00">1:00 PM</time> - <time datetime="16:00">4:00 PM</time></td>
+        </tr>
+        <tr>
+            <td>Friday</td>
+            <td><time datetime="09:00">9:00 AM</time> - <time datetime="12:00">12:00 PM</time></td>
+            <td><time datetime="13:00">1:00 PM</time> - <time datetime="16:00">4:00 PM</time></td>
+        </tr>
+        </tbody>
+    </table>
+    </main>
+<footer class="footer">
+    <p>&copy; 2025 State of Wisconsin Website</p>
+    <a href="https://www.wisconsin.gov/Pages/policies.aspx" target="_blank">Privacy Policy</a> |
+    <a href="#">Terms of Use</a>
+</footer>
+<script src="javascript/contact_script.js"></script>
+</body>
+</html>
