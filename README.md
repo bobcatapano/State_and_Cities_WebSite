@@ -1,4 +1,3 @@
-<img width="800" height="649" alt="1797424055868" src="https://github.com/user-attachments/assets/ab791b78-f1b0-40bb-a967-081db6400696" />
 
 # State and Cities Website: Wisconsin
 
