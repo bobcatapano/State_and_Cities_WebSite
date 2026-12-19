@@ -1,3 +1,4 @@
+<img width="1622" height="933" alt="state_city_front_page" src="https://github.com/user-attachments/assets/6777c6ea-a5c1-4f41-ba2f-6ef2768b6637" />
 
 # State and Cities Website: Wisconsin
 
