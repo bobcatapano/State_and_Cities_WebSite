@@ -1,5 +1,5 @@
 # Live Demo
-<a href="https://d3nlb5xg1jbq3b.cloudfront.net/State_and_Cities_WebSite/index.html target="_blank" rel="noopener noreferrer">Open Link</a>
+<a href=https://d3nlb5xg1jbq3b.cloudfront.net/State_and_Cities_WebSite/index.html target="_blank" rel="noopener noreferrer">Open Link</a>
 
 <img width="1622" height="933" alt="state_city_front_page" src="https://github.com/user-attachments/assets/6777c6ea-a5c1-4f41-ba2f-6ef2768b6637" />
 
