@@ -1,8 +1,11 @@
+# Live Demo
+<a href=https://d3nlb5xg1jbq3b.cloudfront.net/State_and_Cities_WebSite/index.html target="_blank" rel="noopener noreferrer">Open Link</a>
+
 <img width="1622" height="933" alt="state_city_front_page" src="https://github.com/user-attachments/assets/6777c6ea-a5c1-4f41-ba2f-6ef2768b6637" />
 
 # State and Cities Website: Wisconsin
 
-A front-end demo of a state website for Wisconsin that links to pages for three of its cities: Madison, Milwaukee, and Racine.
+A front-end demo of a Wisconsin state website linking to pages for three of its cities: Madison, Milwaukee, and Racine.
 
 This project was created for a class at Western Governors University (WGU) as coursework.
 
